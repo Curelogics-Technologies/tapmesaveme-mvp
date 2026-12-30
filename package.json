@@ -48,7 +48,7 @@
     "date-fns": "4.1.0",
     "embla-carousel-react": "8.5.1",
     "expo-server-sdk": "^4.0.0",
-    "firebase": "^11.10.0",
+    "firebase": "^13.5.1",
     "firebase-admin": "latest",
     "firebase-functions": "latest",
     "input-otp": "1.4.1",
